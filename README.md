@@ -8,7 +8,7 @@ Monte-Carlo methods.
 - 🎯 Focus: stochastic modeling, derivatives pricing, statistical estimation
 - 🛠️ Stack: **Python** (NumPy / SciPy / matplotlib), **C**, **R**
 - 📚 Currently deepening: stochastic calculus, C++ for quant dev
-- 🌍 Languages: Spanish · French · English · (learning European Portuguese)
+- 🌍 Languages: Spanish · French · English · German · (learning European Portuguese)
 
 ## Selected projects
 
