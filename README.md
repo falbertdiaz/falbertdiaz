@@ -25,7 +25,7 @@ Monte-Carlo methods.
 
 - 📈 Interested in the bridge between applied probability and finance —
   first-passage times, barrier models, contagion dynamics.
-- ✉️ Reach me: pacoalbertdiaz05@gmail.com
+- ✉️ Reach me: pacoalbertdiaz05@gmail.com or francisco.albert@grenoble-inp.org
 
 <!--
 Tip: pin degradation-processes and galton-watson-diffusion first.
