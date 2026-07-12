@@ -6,16 +6,16 @@ into clean, tested, reproducible code — especially stochastic processes and
 Monte-Carlo methods.
 
 - 🎯 Focus: stochastic modeling, derivatives pricing, statistical estimation
-- 🛠️ Stack: **Python** (NumPy / SciPy / matplotlib), **C**, **R**
+- 🛠️ Stack: **Python** (NumPy / SciPy / matplotlib), **C**, **R** (shiny)
 - 📚 Currently deepening: stochastic calculus, C++ for quant dev
 - 🌍 Languages: Spanish · French · English · German · (learning European Portuguese)
 
 ## Selected projects
 
 - **[degradation-processes](https://github.com/falbertdiaz/degradation-processes)**
-  — Wiener & Gamma degradation models: simulation, MLE / moments estimation, and
-  failure prediction via first-passage (inverse Gaussian). Same toolkit as
-  first-passage barrier models in credit risk.
+  — R/Shiny app for Wiener & Gamma degradation models: simulation, MLE/moments
+  estimation, and failure prediction via first-passage (inverse Gaussian). Same
+  toolkit as first-passage barrier models in credit risk.
 - **[galton-watson-diffusion](https://github.com/falbertdiaz/galton-watson-diffusion)**
   — Information spread on social networks via branching processes: extinction
   probability as a generating-function fixed point, multitype Perron-Frobenius,
